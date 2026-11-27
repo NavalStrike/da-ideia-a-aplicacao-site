@@ -1,0 +1,5 @@
+title: "Da Ideia à Aplicação — site do livro"
+description: "Código, preços, secções extra e errata do livro Da Ideia à Aplicação, de Anderson Naval."
+lang: pt-PT
+theme: minima
+exclude: [codigo, README.md]

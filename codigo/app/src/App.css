@@ -1,0 +1,25 @@
+:root { --azul: #1F2A44; --dourado: #C9A227;
+  font-family: system-ui, sans-serif; }
+body { margin: 0; background: #fff; color: #1b1b1f; }
+main { max-width: 720px; margin: 0 auto; padding: 16px; }
+h1 { color: var(--azul); }
+.grelha { display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 12px; }
+.cartao { border: 1px solid #e3e6ec; border-radius: 12px;
+  padding: 12px; }
+button { min-height: 48px; width: 100%; border: 0; border-radius: 10px;
+  background: var(--azul); color: #fff; font-size: 1rem;
+    cursor: pointer; }
+button:disabled { background: #a9b4c2; }
+button.secundario { background: transparent; color: var(--azul); }
+input { min-height: 48px; width: 100%; box-sizing: border-box;
+  margin: 8px 0;
+  padding: 0 12px; border: 1px solid #c9d3df; border-radius: 10px;
+    font-size: 1rem; }
+.cesto { margin-top: 24px; padding: 16px; border-radius: 12px;
+  background: #f6f7fb; }
+.aviso { background: #fff7e0; border-left: 4px solid var(--dourado);
+  padding: 8px 12px; }select { min-height: 48px; width: 100%;
+    border-radius: 10px; font-size: 1rem; }
+ul { padding-left: 20px; }

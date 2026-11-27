@@ -4,6 +4,8 @@ layout: home
 
 # Da Ideia à Aplicação — site do livro
 
+*English edition: [From Idea to App — book website](en/)*
+
 Bem-vindo. Este é o site que acompanha o livro **Da Ideia à Aplicação: Cria a tua primeira app com IA, mesmo sem saber programar**, de Anderson Naval. Aqui está tudo o que saiu do papel para o livro ficar mais leve e para poder ser atualizado.
 
 ## Para acabar o tutorial

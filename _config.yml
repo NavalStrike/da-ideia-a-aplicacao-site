@@ -3,3 +3,6 @@ description: "Código, preços, secções extra e errata do livro Da Ideia à Ap
 lang: pt-PT
 theme: minima
 exclude: [codigo, README.md]
+header_pages:
+  - index.md
+  - en/index.md
